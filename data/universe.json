@@ -1,0 +1,454 @@
+{
+  "updated_at": "2026-07-07T20:58:35",
+  "count": 56,
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "market_cap": 4592148938752,
+      "operating_margin": 0.32275,
+      "revenue_growth": 0.166
+    },
+    {
+      "ticker": "ABNB",
+      "name": "Airbnb, Inc.",
+      "sector": "Consumer Cyclical",
+      "market_cap": 87630995456,
+      "operating_margin": 0.03211,
+      "revenue_growth": 0.179
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Technology",
+      "market_cap": 86682828800,
+      "operating_margin": 0.35327998,
+      "revenue_growth": 0.127
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices, Inc.",
+      "sector": "Technology",
+      "market_cap": 189394042880,
+      "operating_margin": 0.38076,
+      "revenue_growth": 0.372
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "sector": "Technology",
+      "market_cap": 43821084672,
+      "operating_margin": 0.29524,
+      "revenue_growth": 0.184
+    },
+    {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies, Inc.",
+      "sector": "Technology",
+      "market_cap": 16389303296,
+      "operating_margin": 0.10611,
+      "revenue_growth": 0.058
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Technology",
+      "market_cap": 470651174912,
+      "operating_margin": 0.31896,
+      "revenue_growth": 0.114
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "market_cap": 900173004800,
+      "operating_margin": 0.14396,
+      "revenue_growth": 0.378
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Cyclical",
+      "market_cap": 2626455863296,
+      "operating_margin": 0.1314,
+      "revenue_growth": 0.166
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "market_cap": 1778859245568,
+      "operating_margin": 0.48988,
+      "revenue_growth": 0.479
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking Holdings Inc. Common St",
+      "sector": "Consumer Cyclical",
+      "market_cap": 140276252672,
+      "operating_margin": 0.25035998,
+      "revenue_growth": 0.162
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Technology",
+      "market_cap": 103643373568,
+      "operating_margin": 0.29699,
+      "revenue_growth": 0.187
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "sector": "Communication Services",
+      "market_cap": 83518701568,
+      "operating_margin": 0.13145,
+      "revenue_growth": 0.053
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Technology",
+      "market_cap": 135667343360,
+      "operating_margin": 0.218,
+      "revenue_growth": 0.133
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "sector": "Technology",
+      "market_cap": 203020533760,
+      "operating_margin": -0.022079999,
+      "revenue_growth": 0.256
+    },
+    {
+      "ticker": "DASH",
+      "name": "DoorDash, Inc.",
+      "sector": "Consumer Cyclical",
+      "market_cap": 82115551232,
+      "operating_margin": 0.052529998,
+      "revenue_growth": 0.331
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "sector": "Technology",
+      "market_cap": 90901553152,
+      "operating_margin": 0.00797,
+      "revenue_growth": 0.322
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "market_cap": 169153593344,
+      "operating_margin": 0.15512,
+      "revenue_growth": 0.065
+    },
+    {
+      "ticker": "EA",
+      "name": "Electronic Arts Inc.",
+      "sector": "Communication Services",
+      "market_cap": 51456712704,
+      "operating_margin": 0.24009001,
+      "revenue_growth": 0.119
+    },
+    {
+      "ticker": "EBAY",
+      "name": "eBay Inc.",
+      "sector": "Consumer Cyclical",
+      "market_cap": 50469478400,
+      "operating_margin": 0.23146999,
+      "revenue_growth": 0.195
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet, Inc.",
+      "sector": "Technology",
+      "market_cap": 118945472512,
+      "operating_margin": 0.31282,
+      "revenue_growth": 0.201
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "market_cap": 4471754588160,
+      "operating_margin": 0.36121,
+      "revenue_growth": 0.218
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines",
+      "sector": "Technology",
+      "market_cap": 281514442752,
+      "operating_margin": 0.13809,
+      "revenue_growth": 0.095
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "sector": "Technology",
+      "market_cap": 74440359936,
+      "operating_margin": 0.46974,
+      "revenue_growth": 0.104
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "sector": "Technology",
+      "market_cap": 304767074304,
+      "operating_margin": 0.41215,
+      "revenue_growth": 0.115
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Technology",
+      "market_cap": 437949988864,
+      "operating_margin": 0.35042998,
+      "revenue_growth": 0.238
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip Technology Incorporat",
+      "sector": "Technology",
+      "market_cap": 47480725504,
+      "operating_margin": 0.17068,
+      "revenue_growth": 0.351
+    },
+    {
+      "ticker": "MDB",
+      "name": "MongoDB, Inc.",
+      "sector": "Technology",
+      "market_cap": 28787392512,
+      "operating_margin": -0.03607,
+      "revenue_growth": 0.252
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "market_cap": 1523790118912,
+      "operating_margin": 0.40617,
+      "revenue_growth": 0.331
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "sector": "Technology",
+      "market_cap": 218061406208,
+      "operating_margin": 0.14479999,
+      "revenue_growth": 0.276
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "market_cap": 2872872796160,
+      "operating_margin": 0.46326,
+      "revenue_growth": 0.183
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "market_cap": 1112169906176,
+      "operating_margin": 0.80370003,
+      "revenue_growth": 3.457
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare, Inc.",
+      "sector": "Technology",
+      "market_cap": 87865286656,
+      "operating_margin": -0.09689999,
+      "revenue_growth": 0.335
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "market_cap": 320104890368,
+      "operating_margin": 0.32303002,
+      "revenue_growth": 0.162
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "sector": "Technology",
+      "market_cap": 111309078528,
+      "operating_margin": 0.13342,
+      "revenue_growth": 0.221
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "market_cap": 4736416743424,
+      "operating_margin": 0.65596,
+      "revenue_growth": 0.852
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors N.V.",
+      "sector": "Technology",
+      "market_cap": 70820659200,
+      "operating_margin": 0.27664,
+      "revenue_growth": 0.122
+    },
+    {
+      "ticker": "ON",
+      "name": "ON Semiconductor Corporation",
+      "sector": "Technology",
+      "market_cap": 36851986432,
+      "operating_margin": 0.18232,
+      "revenue_growth": 0.047
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "sector": "Technology",
+      "market_cap": 414096490496,
+      "operating_margin": 0.36202,
+      "revenue_growth": 0.206
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Technology",
+      "market_cap": 291386949632,
+      "operating_margin": -0.02465,
+      "revenue_growth": 0.311
+    },
+    {
+      "ticker": "PINS",
+      "name": "Pinterest, Inc.",
+      "sector": "Communication Services",
+      "market_cap": 12463500288,
+      "operating_margin": -0.03295,
+      "revenue_growth": 0.178
+    },
+    {
+      "ticker": "RBLX",
+      "name": "Roblox Corporation",
+      "sector": "Communication Services",
+      "market_cap": 40832266240,
+      "operating_margin": -0.16436,
+      "revenue_growth": 0.393
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Technology",
+      "market_cap": 155900231680,
+      "operating_margin": 0.1571,
+      "revenue_growth": 0.343
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "sector": "Technology",
+      "market_cap": 90840391680,
+      "operating_margin": -0.22173999,
+      "revenue_growth": 0.335
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys, Inc.",
+      "sector": "Technology",
+      "market_cap": 84685561856,
+      "operating_margin": 0.10383,
+      "revenue_growth": 0.419
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "sector": "Communication Services",
+      "market_cap": 99316547584,
+      "operating_margin": 0.15773,
+      "revenue_growth": 0.082
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T Inc.",
+      "sector": "Communication Services",
+      "market_cap": 142996815872,
+      "operating_margin": 0.22723,
+      "revenue_growth": 0.029
+    },
+    {
+      "ticker": "TEAM",
+      "name": "Atlassian Corporation",
+      "sector": "Technology",
+      "market_cap": 21697150976,
+      "operating_margin": 0.093760006,
+      "revenue_growth": 0.317
+    },
+    {
+      "ticker": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "sector": "Communication Services",
+      "market_cap": 196733976576,
+      "operating_margin": 0.2401,
+      "revenue_growth": 0.106
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Cyclical",
+      "market_cap": 1576540176384,
+      "operating_margin": 0.04203,
+      "revenue_growth": 0.158
+    },
+    {
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive Software, ",
+      "sector": "Communication Services",
+      "market_cap": 47978123264,
+      "operating_margin": 0.02328,
+      "revenue_growth": 0.061
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "sector": "Technology",
+      "market_cap": 276213170176,
+      "operating_margin": 0.37824002,
+      "revenue_growth": 0.186
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies, Inc.",
+      "sector": "Technology",
+      "market_cap": 147418071040,
+      "operating_margin": 0.14565,
+      "revenue_growth": 0.145
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon Communications Inc.",
+      "sector": "Communication Services",
+      "market_cap": 175665758208,
+      "operating_margin": 0.25186002,
+      "revenue_growth": 0.029
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "sector": "Technology",
+      "market_cap": 34079870976,
+      "operating_margin": 0.13297,
+      "revenue_growth": 0.135
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler, Inc.",
+      "sector": "Technology",
+      "market_cap": 24324345856,
+      "operating_margin": -0.03276,
+      "revenue_growth": 0.254
+    }
+  ]
+}
