@@ -1,38 +1,22 @@
 {
-  "scanned_at": "2026-07-08T21:53:51",
-  "universe_updated_at": "2026-07-07T20:58:35",
-  "universe_count": 56,
-  "candidate_count": 38,
+  "scanned_at": "2026-09-11T21:31:05+09:00",
+  "universe_updated_at": "2026-09-11T21:28:43",
+  "universe_count": 55,
+  "candidate_count": 46,
+  "checked_count": 55,
+  "failures": [],
   "results": [
     {
-      "ticker": "INTU",
-      "name": "Intuit Inc.",
-      "sector": "Technology",
-      "price": 281.17,
-      "drawdown": 65.4,
-      "target_gap": 73.1,
-      "per_current": 19.9,
-      "per_percentile": 1.2,
-      "per_band": "44.7~72.5",
-      "score": 99.0,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "sector": "Technology",
-      "price": 141.6,
-      "drawdown": 59.0,
-      "target_gap": 77.9,
-      "per_current": 23.9,
-      "per_percentile": 7.3,
-      "per_band": "24.5~50.0",
-      "score": 94.2,
+      "price": 152.94,
+      "drawdown": 53.6,
+      "target_gap": 57.8,
+      "per_current": 25.8,
+      "per_percentile": 18.7,
+      "per_band": "24.0~49.8",
+      "score": 85.0,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
@@ -44,13 +28,13 @@
       "ticker": "ADSK",
       "name": "Autodesk, Inc.",
       "sector": "Technology",
-      "price": 212.38,
-      "drawdown": 35.5,
-      "target_gap": 50.0,
-      "per_current": 39.9,
-      "per_percentile": 1.3,
-      "per_band": "46.9~71.0",
-      "score": 84.4,
+      "price": 211.61,
+      "drawdown": 35.2,
+      "target_gap": 49.0,
+      "per_current": 39.3,
+      "per_percentile": 2.1,
+      "per_band": "45.3~67.2",
+      "score": 82.7,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
@@ -58,314 +42,38 @@
       ],
       "flags": []
     },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Technology",
-      "price": 169.52,
-      "drawdown": 38.5,
-      "target_gap": 45.4,
-      "per_current": 18.6,
-      "per_percentile": 1.5,
-      "per_band": "30.6~974.9",
-      "score": 83.3,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "sector": "Communication Services",
-      "price": 76.18,
-      "drawdown": 40.9,
-      "target_gap": 49.3,
-      "per_current": 29.2,
-      "per_percentile": 15.6,
-      "per_band": "23.5~59.0",
-      "score": 77.8,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Technology",
-      "price": 110.73,
-      "drawdown": 47.3,
-      "target_gap": 27.4,
-      "per_current": 65.3,
-      "per_percentile": 6.6,
-      "per_band": "80.9~389.5",
-      "score": 72.7,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "sector": "Communication Services",
-      "price": 23.41,
-      "drawdown": 30.7,
-      "target_gap": 37.1,
-      "per_current": 4.2,
-      "per_percentile": 0.9,
-      "per_band": "5.4~26.6",
-      "score": 68.9,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": [
-        "이익전망하향",
-        "성장둔화"
-      ]
-    },
-    {
-      "ticker": "TMUS",
-      "name": "T-Mobile US, Inc.",
-      "sector": "Communication Services",
-      "price": 184.73,
-      "drawdown": 29.4,
-      "target_gap": 39.6,
-      "per_current": 18.2,
-      "per_percentile": 2.2,
-      "per_band": "19.8~58.1",
-      "score": 68.7,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "sector": "Technology",
-      "price": 221.54,
-      "drawdown": 42.4,
-      "target_gap": 23.0,
-      "per_current": 12.4,
-      "per_percentile": 1.3,
-      "per_band": "18.5~48.1",
-      "score": 68.2,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Technology",
-      "price": 196.93,
-      "drawdown": 16.7,
-      "target_gap": 53.2,
-      "per_current": 39.7,
-      "per_percentile": 8.3,
-      "per_band": "41.0~237.7",
-      "score": 63.4,
-      "signals": [
-        "PER밴드하단",
-        "목표가괴리"
-      ],
-      "flags": []
-    }
-  ],
-  "all_results": [
     {
       "ticker": "INTU",
       "name": "Intuit Inc.",
       "sector": "Technology",
-      "price": 281.17,
-      "drawdown": 65.4,
-      "target_gap": 73.1,
-      "per_current": 19.9,
-      "per_percentile": 1.2,
-      "per_band": "44.7~72.5",
-      "score": 99.0,
+      "price": 312.77,
+      "drawdown": 55.6,
+      "target_gap": 29.7,
+      "per_current": 18.3,
+      "per_percentile": 0.4,
+      "per_band": "29.0~69.2",
+      "score": 82.3,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
         "목표가괴리"
       ],
       "flags": []
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle Corporation",
-      "sector": "Technology",
-      "price": 141.6,
-      "drawdown": 59.0,
-      "target_gap": 77.9,
-      "per_current": 23.9,
-      "per_percentile": 7.3,
-      "per_band": "24.5~50.0",
-      "score": 94.2,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk, Inc.",
-      "sector": "Technology",
-      "price": 212.38,
-      "drawdown": 35.5,
-      "target_gap": 50.0,
-      "per_current": 39.9,
-      "per_percentile": 1.3,
-      "per_band": "46.9~71.0",
-      "score": 84.4,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce, Inc.",
-      "sector": "Technology",
-      "price": 169.52,
-      "drawdown": 38.5,
-      "target_gap": 45.4,
-      "per_current": 18.6,
-      "per_percentile": 1.5,
-      "per_band": "30.6~974.9",
-      "score": 83.3,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix, Inc.",
-      "sector": "Communication Services",
-      "price": 76.18,
-      "drawdown": 40.9,
-      "target_gap": 49.3,
-      "per_current": 29.2,
-      "per_percentile": 15.6,
-      "per_band": "23.5~59.0",
-      "score": 77.8,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "NOW",
-      "name": "ServiceNow, Inc.",
-      "sector": "Technology",
-      "price": 110.73,
-      "drawdown": 47.3,
-      "target_gap": 27.4,
-      "per_current": 65.3,
-      "per_percentile": 6.6,
-      "per_band": "80.9~389.5",
-      "score": 72.7,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "sector": "Communication Services",
-      "price": 23.41,
-      "drawdown": 30.7,
-      "target_gap": 37.1,
-      "per_current": 4.2,
-      "per_percentile": 0.9,
-      "per_band": "5.4~26.6",
-      "score": 68.9,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": [
-        "이익전망하향",
-        "성장둔화"
-      ]
     },
     {
       "ticker": "TMUS",
       "name": "T-Mobile US, Inc.",
       "sector": "Communication Services",
-      "price": 184.73,
-      "drawdown": 29.4,
-      "target_gap": 39.6,
-      "per_current": 18.2,
-      "per_percentile": 2.2,
-      "per_band": "19.8~58.1",
-      "score": 68.7,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "ADBE",
-      "name": "Adobe Inc.",
-      "sector": "Technology",
-      "price": 221.54,
-      "drawdown": 42.4,
-      "target_gap": 23.0,
-      "per_current": 12.4,
+      "price": 177.16,
+      "drawdown": 27.5,
+      "target_gap": 37.4,
+      "per_current": 17.3,
       "per_percentile": 1.3,
-      "per_band": "18.5~48.1",
-      "score": 68.2,
+      "per_band": "18.9~57.1",
+      "score": 65.6,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "sector": "Technology",
-      "price": 196.93,
-      "drawdown": 16.7,
-      "target_gap": 53.2,
-      "per_current": 39.7,
-      "per_percentile": 8.3,
-      "per_band": "41.0~237.7",
-      "score": 63.4,
-      "signals": [
-        "PER밴드하단",
         "목표가괴리"
       ],
       "flags": []
@@ -374,31 +82,13 @@
       "ticker": "UBER",
       "name": "Uber Technologies, Inc.",
       "sector": "Technology",
-      "price": 74.33,
-      "drawdown": 27.1,
-      "target_gap": 40.6,
-      "per_current": 15.1,
-      "per_percentile": 8.3,
-      "per_band": "15.2~76.8",
-      "score": 62.4,
-      "signals": [
-        "PER밴드하단",
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "T",
-      "name": "AT&T Inc.",
-      "sector": "Communication Services",
-      "price": 21.09,
-      "drawdown": 29.2,
-      "target_gap": 42.4,
-      "per_current": 6.7,
-      "per_percentile": 14.0,
-      "per_band": "6.5~16.4",
-      "score": 61.4,
+      "price": 72.56,
+      "drawdown": 28.9,
+      "target_gap": 39.3,
+      "per_current": 14.7,
+      "per_percentile": 7.2,
+      "per_band": "15.1~77.1",
+      "score": 64.0,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
@@ -409,16 +99,16 @@
       ]
     },
     {
-      "ticker": "TEAM",
-      "name": "Atlassian Corporation",
-      "sector": "Technology",
-      "price": 88.39,
-      "drawdown": 60.3,
-      "target_gap": 58.2,
-      "per_current": null,
-      "per_percentile": null,
-      "per_band": null,
-      "score": 60.0,
+      "ticker": "PINS",
+      "name": "Pinterest, Inc.",
+      "sector": "Communication Services",
+      "price": 18.78,
+      "drawdown": 49.3,
+      "target_gap": 54.4,
+      "per_current": 22.2,
+      "per_percentile": 88.9,
+      "per_band": "6.1~22.9",
+      "score": 59.3,
       "signals": [
         "고점대비낙폭",
         "목표가괴리"
@@ -426,34 +116,52 @@
       "flags": []
     },
     {
-      "ticker": "DIS",
-      "name": "Walt Disney Company (The)",
-      "sector": "Communication Services",
-      "price": 97.48,
-      "drawdown": 21.0,
-      "target_gap": 33.0,
-      "per_current": 13.6,
-      "per_percentile": 1.2,
-      "per_band": "15.1~82.9",
-      "score": 55.5,
+      "ticker": "ON",
+      "name": "ON Semiconductor Corporation",
+      "sector": "Technology",
+      "price": 70.17,
+      "drawdown": 48.0,
+      "target_gap": 52.6,
+      "per_current": 225.8,
+      "per_percentile": 91.2,
+      "per_band": "11.0~205.0",
+      "score": 58.0,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": [
+        "성장둔화"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "price": 218.36,
+      "drawdown": 7.7,
+      "target_gap": 49.8,
+      "per_current": 43.9,
+      "per_percentile": 15.3,
+      "per_band": "40.3~236.4",
+      "score": 57.6,
       "signals": [
         "PER밴드하단",
-        "고점대비낙폭",
         "목표가괴리"
       ],
       "flags": []
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "sector": "Technology",
-      "price": 388.84,
-      "drawdown": 30.0,
-      "target_gap": 44.0,
-      "per_current": 28.4,
-      "per_percentile": 24.4,
-      "per_band": "25.3~39.4",
-      "score": 55.3,
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "price": 76.01,
+      "drawdown": 39.1,
+      "target_gap": 23.2,
+      "per_current": 28.8,
+      "per_percentile": 17.4,
+      "per_band": "23.3~58.3",
+      "score": 52.3,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
@@ -465,13 +173,33 @@
       "ticker": "DASH",
       "name": "DoorDash, Inc.",
       "sector": "Consumer Cyclical",
-      "price": 195.72,
-      "drawdown": 31.4,
-      "target_gap": 25.6,
-      "per_current": 86.1,
-      "per_percentile": 8.2,
-      "per_band": "100.1~737.4",
-      "score": 54.0,
+      "price": 201.03,
+      "drawdown": 29.6,
+      "target_gap": 26.8,
+      "per_current": 88.0,
+      "per_percentile": 10.0,
+      "per_band": "87.8~733.4",
+      "score": 51.7,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    }
+  ],
+  "all_results": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "sector": "Technology",
+      "price": 152.94,
+      "drawdown": 53.6,
+      "target_gap": 57.8,
+      "per_current": 25.8,
+      "per_percentile": 18.7,
+      "per_band": "24.0~49.8",
+      "score": 85.0,
       "signals": [
         "PER밴드하단",
         "고점대비낙폭",
@@ -480,186 +208,90 @@
       "flags": []
     },
     {
-      "ticker": "ZS",
-      "name": "Zscaler, Inc.",
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
       "sector": "Technology",
-      "price": 149.5,
+      "price": 211.61,
+      "drawdown": 35.2,
+      "target_gap": 49.0,
+      "per_current": 39.3,
+      "per_percentile": 2.1,
+      "per_band": "45.3~67.2",
+      "score": 82.7,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "sector": "Technology",
+      "price": 312.77,
       "drawdown": 55.6,
-      "target_gap": 28.8,
-      "per_current": null,
-      "per_percentile": null,
-      "per_band": null,
-      "score": 41.8,
-      "signals": [
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "sector": "Consumer Cyclical",
-      "price": 245.98,
-      "drawdown": 11.7,
-      "target_gap": 27.2,
-      "per_current": 34.1,
-      "per_percentile": 13.2,
-      "per_band": "33.2~65.0",
-      "score": 39.9,
+      "target_gap": 29.7,
+      "per_current": 18.3,
+      "per_percentile": 0.4,
+      "per_band": "29.0~69.2",
+      "score": 82.3,
       "signals": [
         "PER밴드하단",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "SHOP",
-      "name": "Shopify Inc.",
-      "sector": "Technology",
-      "price": 121.88,
-      "drawdown": 33.1,
-      "target_gap": 20.9,
-      "per_current": 120.7,
-      "per_percentile": 26.0,
-      "per_band": "72.4~1121.4",
-      "score": 37.3,
-      "signals": [
         "고점대비낙폭",
         "목표가괴리"
       ],
       "flags": []
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "price": 938.38,
-      "drawdown": 25.2,
-      "target_gap": 58.4,
-      "per_current": 124.1,
-      "per_percentile": 80.5,
-      "per_band": "7.4~145.7",
-      "score": 35.2,
+      "ticker": "TMUS",
+      "name": "T-Mobile US, Inc.",
+      "sector": "Communication Services",
+      "price": 177.16,
+      "drawdown": 27.5,
+      "target_gap": 37.4,
+      "per_current": 17.3,
+      "per_percentile": 1.3,
+      "per_band": "18.9~57.1",
+      "score": 65.6,
       "signals": [
+        "PER밴드하단",
         "고점대비낙폭",
         "목표가괴리"
       ],
       "flags": []
     },
     {
-      "ticker": "SNPS",
-      "name": "Synopsys, Inc.",
+      "ticker": "UBER",
+      "name": "Uber Technologies, Inc.",
       "sector": "Technology",
-      "price": 436.63,
-      "drawdown": 33.0,
-      "target_gap": 29.1,
-      "per_current": 62.8,
-      "per_percentile": 41.5,
-      "per_band": "42.2~87.8",
-      "score": 31.9,
-      "signals": [
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "AKAM",
-      "name": "Akamai Technologies, Inc.",
-      "sector": "Technology",
-      "price": 114.37,
-      "drawdown": 30.9,
+      "price": 72.56,
+      "drawdown": 28.9,
       "target_gap": 39.3,
-      "per_current": 36.8,
-      "per_percentile": 96.3,
-      "per_band": "22.1~32.8",
-      "score": 31.7,
+      "per_current": 14.7,
+      "per_percentile": 7.2,
+      "per_band": "15.1~77.1",
+      "score": 64.0,
       "signals": [
+        "PER밴드하단",
         "고점대비낙폭",
         "목표가괴리"
       ],
-      "flags": []
+      "flags": [
+        "이익전망하향"
+      ]
     },
     {
       "ticker": "PINS",
       "name": "Pinterest, Inc.",
       "sector": "Communication Services",
-      "price": 22.42,
-      "drawdown": 43.9,
-      "target_gap": 23.9,
-      "per_current": 25.9,
-      "per_percentile": 98.4,
-      "per_band": "5.9~19.7",
-      "score": 31.5,
-      "signals": [
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "RBLX",
-      "name": "Roblox Corporation",
-      "sector": "Communication Services",
-      "price": 56.71,
-      "drawdown": 62.3,
-      "target_gap": 16.3,
-      "per_current": null,
-      "per_percentile": null,
-      "per_band": null,
-      "score": 31.1,
-      "signals": [
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "META",
-      "name": "Meta Platforms, Inc.",
-      "sector": "Communication Services",
-      "price": 615.58,
-      "drawdown": 22.7,
-      "target_gap": 34.5,
-      "per_current": 22.4,
-      "per_percentile": 38.0,
-      "per_band": "15.4~32.0",
-      "score": 29.0,
-      "signals": [
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "sector": "Technology",
-      "price": 370.78,
-      "drawdown": 25.1,
-      "target_gap": 41.3,
-      "per_current": 76.3,
-      "per_percentile": 74.5,
-      "per_band": "19.3~186.9",
-      "score": 27.6,
-      "signals": [
-        "고점대비낙폭",
-        "목표가괴리"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "WDAY",
-      "name": "Workday, Inc.",
-      "sector": "Technology",
-      "price": 143.65,
-      "drawdown": 42.5,
-      "target_gap": 18.8,
-      "per_current": 41.7,
-      "per_percentile": 74.6,
-      "per_band": "24.0~89.3",
-      "score": 25.7,
+      "price": 18.78,
+      "drawdown": 49.3,
+      "target_gap": 54.4,
+      "per_current": 22.2,
+      "per_percentile": 88.9,
+      "per_band": "6.1~22.9",
+      "score": 59.3,
       "signals": [
         "고점대비낙폭",
         "목표가괴리"
@@ -670,13 +302,13 @@
       "ticker": "ON",
       "name": "ON Semiconductor Corporation",
       "sector": "Technology",
-      "price": 91.1,
-      "drawdown": 32.5,
-      "target_gap": 24.8,
-      "per_current": 293.0,
-      "per_percentile": 96.1,
-      "per_band": "10.5~181.4",
-      "score": 20.9,
+      "price": 70.17,
+      "drawdown": 48.0,
+      "target_gap": 52.6,
+      "per_current": 225.8,
+      "per_percentile": 91.2,
+      "per_band": "11.0~205.0",
+      "score": 58.0,
       "signals": [
         "고점대비낙폭",
         "목표가괴리"
@@ -686,16 +318,86 @@
       ]
     },
     {
-      "ticker": "SPOT",
-      "name": "Spotify Technology S.A.",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "price": 218.36,
+      "drawdown": 7.7,
+      "target_gap": 49.8,
+      "per_current": 43.9,
+      "per_percentile": 15.3,
+      "per_band": "40.3~236.4",
+      "score": 57.6,
+      "signals": [
+        "PER밴드하단",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
       "sector": "Communication Services",
-      "price": 493.95,
-      "drawdown": 34.0,
-      "target_gap": 20.9,
-      "per_current": 45.9,
-      "per_percentile": 56.3,
-      "per_band": "18.8~115.3",
-      "score": 19.1,
+      "price": 76.01,
+      "drawdown": 39.1,
+      "target_gap": 23.2,
+      "per_current": 28.8,
+      "per_percentile": 17.4,
+      "per_band": "23.3~58.3",
+      "score": 52.3,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "DASH",
+      "name": "DoorDash, Inc.",
+      "sector": "Consumer Cyclical",
+      "price": 201.03,
+      "drawdown": 29.6,
+      "target_gap": 26.8,
+      "per_current": 88.0,
+      "per_percentile": 10.0,
+      "per_band": "87.8~733.4",
+      "score": 51.7,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Technology",
+      "price": 248.83,
+      "drawdown": 32.9,
+      "target_gap": 12.5,
+      "per_current": 13.9,
+      "per_percentile": 6.1,
+      "per_band": "15.0~45.6",
+      "score": 48.0,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Technology",
+      "price": 126.6,
+      "drawdown": 30.5,
+      "target_gap": 35.1,
+      "per_current": 125.4,
+      "per_percentile": 28.5,
+      "per_band": "72.4~883.7",
+      "score": 45.0,
       "signals": [
         "고점대비낙폭",
         "목표가괴리"
@@ -703,16 +405,322 @@
       "flags": []
     },
     {
+      "ticker": "SNPS",
+      "name": "Synopsys, Inc.",
+      "sector": "Technology",
+      "price": 397.17,
+      "drawdown": 26.4,
+      "target_gap": 37.5,
+      "per_current": 57.1,
+      "per_percentile": 26.7,
+      "per_band": "42.3~87.9",
+      "score": 44.3,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow, Inc.",
+      "sector": "Technology",
+      "price": 131.17,
+      "drawdown": 32.6,
+      "target_gap": 9.0,
+      "per_current": 77.6,
+      "per_percentile": 12.0,
+      "per_band": "70.6~381.1",
+      "score": 43.0,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭"
+      ],
+      "flags": []
+    },
+    {
       "ticker": "MCHP",
       "name": "Microchip Technology Incorporat",
       "sector": "Technology",
-      "price": 84.15,
-      "drawdown": 20.5,
-      "target_gap": 34.2,
-      "per_current": 198.7,
-      "per_percentile": 96.0,
-      "per_band": "14.5~24.0",
-      "score": 17.0,
+      "price": 71.58,
+      "drawdown": 32.4,
+      "target_gap": 51.8,
+      "per_current": 169.0,
+      "per_percentile": 91.8,
+      "per_band": "14.4~25.4",
+      "score": 42.4,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines",
+      "sector": "Technology",
+      "price": 234.02,
+      "drawdown": 29.6,
+      "target_gap": 4.8,
+      "per_current": 20.8,
+      "per_percentile": 9.3,
+      "per_band": "20.9~73.1",
+      "score": 42.2,
+      "signals": [
+        "PER밴드하단",
+        "고점대비낙폭"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials, Inc.",
+      "sector": "Technology",
+      "price": 454.01,
+      "drawdown": 38.6,
+      "target_gap": 41.2,
+      "per_current": 51.5,
+      "per_percentile": 94.7,
+      "per_band": "12.5~40.1",
+      "score": 41.0,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "sector": "Technology",
+      "price": 284.95,
+      "drawdown": 31.6,
+      "target_gap": 41.5,
+      "per_current": 70.8,
+      "per_percentile": 42.6,
+      "per_band": "50.5~87.7",
+      "score": 40.2,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler, Inc.",
+      "sector": "Technology",
+      "price": 163.48,
+      "drawdown": 51.5,
+      "target_gap": 26.8,
+      "per_current": null,
+      "per_percentile": null,
+      "per_band": null,
+      "score": 40.1,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "AKAM",
+      "name": "Akamai Technologies, Inc.",
+      "sector": "Technology",
+      "price": 107.13,
+      "drawdown": 35.2,
+      "target_gap": 43.1,
+      "per_current": 34.1,
+      "per_percentile": 91.8,
+      "per_band": "21.9~33.0",
+      "score": 39.3,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "sector": "Consumer Cyclical",
+      "price": 251.89,
+      "drawdown": 12.3,
+      "target_gap": 30.3,
+      "per_current": 35.0,
+      "per_percentile": 17.7,
+      "per_band": "33.2~65.1",
+      "score": 38.9,
+      "signals": [
+        "PER밴드하단",
+        "목표가괴리"
+      ],
+      "flags": [
+        "이익전망하향"
+      ]
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corporation",
+      "sector": "Technology",
+      "price": 177.18,
+      "drawdown": 42.4,
+      "target_gap": 31.9,
+      "per_current": 47.9,
+      "per_percentile": 90.0,
+      "per_band": "12.6~47.9",
+      "score": 36.9,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "price": 105.82,
+      "drawdown": 9.6,
+      "target_gap": 21.1,
+      "per_current": 14.7,
+      "per_percentile": 11.6,
+      "per_band": "14.5~79.9",
+      "score": 36.0,
+      "signals": [
+        "PER밴드하단",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "price": 360.83,
+      "drawdown": 27.1,
+      "target_gap": 47.4,
+      "per_current": 74.5,
+      "per_percentile": 71.0,
+      "per_band": "20.3~187.5",
+      "score": 34.9,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "NXPI",
+      "name": "NXP Semiconductors N.V.",
+      "sector": "Technology",
+      "price": 226.47,
+      "drawdown": 33.4,
+      "target_gap": 37.4,
+      "per_current": 28.3,
+      "per_percentile": 90.9,
+      "per_band": "14.3~27.9",
+      "score": 32.6,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "price": 977.41,
+      "drawdown": 22.1,
+      "target_gap": 54.8,
+      "per_current": 129.3,
+      "per_percentile": 82.1,
+      "per_band": "7.4~145.7",
+      "score": 32.1,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "sector": "Technology",
+      "price": 243.0,
+      "drawdown": 9.7,
+      "target_gap": 12.5,
+      "per_current": 26.8,
+      "per_percentile": 11.4,
+      "per_band": "21.8~901.8",
+      "score": 30.9,
+      "signals": [
+        "PER밴드하단"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "RBLX",
+      "name": "Roblox Corporation",
+      "sector": "Communication Services",
+      "price": 44.88,
+      "drawdown": 68.4,
+      "target_gap": 5.8,
+      "per_current": null,
+      "per_percentile": null,
+      "per_band": null,
+      "score": 30.0,
+      "signals": [
+        "고점대비낙폭"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking Holdings Inc. Common St",
+      "sector": "Consumer Cyclical",
+      "price": 174.33,
+      "drawdown": 22.5,
+      "target_gap": 36.9,
+      "per_current": 24.2,
+      "per_percentile": 43.5,
+      "per_band": "19.4~29.7",
+      "score": 26.5,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "price": 492.44,
+      "drawdown": 11.1,
+      "target_gap": 16.3,
+      "per_current": 27.3,
+      "per_percentile": 20.4,
+      "per_band": "25.1~39.3",
+      "score": 24.8,
+      "signals": [
+        "PER밴드하단",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corporation",
+      "sector": "Technology",
+      "price": 298.01,
+      "drawdown": 32.0,
+      "target_gap": 25.2,
+      "per_current": 51.3,
+      "per_percentile": 89.0,
+      "per_band": "12.4~52.4",
+      "score": 20.8,
       "signals": [
         "고점대비낙폭",
         "목표가괴리"
@@ -723,45 +731,13 @@
       "ticker": "MRVL",
       "name": "Marvell Technology, Inc.",
       "sector": "Technology",
-      "price": 230.7,
-      "drawdown": 30.1,
-      "target_gap": 9.3,
+      "price": 226.96,
+      "drawdown": 31.2,
+      "target_gap": 25.4,
       "per_current": null,
       "per_percentile": null,
       "per_band": null,
-      "score": 10.1,
-      "signals": [
-        "고점대비낙폭"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA Corporation",
-      "sector": "Technology",
-      "price": 216.47,
-      "drawdown": 29.6,
-      "target_gap": 1.6,
-      "per_current": 69.6,
-      "per_percentile": 98.6,
-      "per_band": "12.6~42.3",
-      "score": 9.6,
-      "signals": [
-        "고점대비낙폭"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "BKNG",
-      "name": "Booking Holdings Inc. Common St",
-      "sector": "Consumer Cyclical",
-      "price": 181.95,
-      "drawdown": 21.5,
-      "target_gap": 23.3,
-      "per_current": 26.1,
-      "per_percentile": 56.9,
-      "per_band": "20.1~30.6",
-      "score": 8.6,
+      "score": 20.1,
       "signals": [
         "고점대비낙폭",
         "목표가괴리"
@@ -769,50 +745,35 @@
       "flags": []
     },
     {
-      "ticker": "VZ",
-      "name": "Verizon Communications Inc.",
-      "sector": "Communication Services",
-      "price": 42.59,
-      "drawdown": 17.6,
-      "target_gap": 21.9,
-      "per_current": 10.4,
-      "per_percentile": 71.7,
-      "per_band": "5.8~13.0",
-      "score": 5.9,
+      "ticker": "DDOG",
+      "name": "Datadog, Inc.",
+      "sector": "Technology",
+      "price": 221.72,
+      "drawdown": 24.3,
+      "target_gap": 28.8,
+      "per_current": 689.2,
+      "per_percentile": 53.0,
+      "per_band": "249.3~994.1",
+      "score": 16.1,
       "signals": [
+        "고점대비낙폭",
         "목표가괴리"
       ],
       "flags": []
     },
     {
-      "ticker": "LRCX",
-      "name": "Lam Research Corporation",
-      "sector": "Technology",
-      "price": 326.13,
-      "drawdown": 25.6,
-      "target_gap": 8.5,
-      "per_current": 76.1,
-      "per_percentile": 98.3,
-      "per_band": "12.1~44.7",
-      "score": 5.6,
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive Software, ",
+      "sector": "Communication Services",
+      "price": 216.96,
+      "drawdown": 18.4,
+      "target_gap": 32.0,
+      "per_current": null,
+      "per_percentile": null,
+      "per_band": null,
+      "score": 14.6,
       "signals": [
-        "고점대비낙폭"
-      ],
-      "flags": []
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials, Inc.",
-      "sector": "Technology",
-      "price": 554.5,
-      "drawdown": 25.0,
-      "target_gap": 5.8,
-      "per_current": 62.9,
-      "per_percentile": 98.7,
-      "per_band": "12.5~31.7",
-      "score": 5.0,
-      "signals": [
-        "고점대비낙폭"
+        "목표가괴리"
       ],
       "flags": []
     },
@@ -820,14 +781,31 @@
       "ticker": "ADI",
       "name": "Analog Devices, Inc.",
       "sector": "Technology",
-      "price": 379.03,
-      "drawdown": 15.0,
-      "target_gap": 19.7,
-      "per_current": 81.4,
-      "per_percentile": 95.9,
-      "per_band": "26.0~71.0",
-      "score": 4.0,
+      "price": 361.25,
+      "drawdown": 19.0,
+      "target_gap": 30.2,
+      "per_current": 77.2,
+      "per_percentile": 92.5,
+      "per_band": "25.7~72.7",
+      "score": 13.0,
       "signals": [
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology S.A.",
+      "sector": "Communication Services",
+      "price": 521.73,
+      "drawdown": 30.0,
+      "target_gap": 17.2,
+      "per_current": 48.5,
+      "per_percentile": 60.2,
+      "per_band": "18.8~115.3",
+      "score": 11.9,
+      "signals": [
+        "고점대비낙폭",
         "목표가괴리"
       ],
       "flags": []
@@ -836,13 +814,164 @@
       "ticker": "GOOGL",
       "name": "Alphabet Inc.",
       "sector": "Communication Services",
-      "price": 367.03,
-      "drawdown": 10.2,
-      "target_gap": 17.8,
-      "per_current": 16.3,
-      "per_percentile": 94.6,
-      "per_band": "9.6~14.9",
-      "score": 2.4,
+      "price": 332.6,
+      "drawdown": 18.6,
+      "target_gap": 28.7,
+      "per_current": 14.8,
+      "per_percentile": 86.1,
+      "per_band": "9.6~15.3",
+      "score": 11.7,
+      "signals": [
+        "목표가괴리"
+      ],
+      "flags": [
+        "이익전망하향"
+      ]
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Incorporated",
+      "sector": "Technology",
+      "price": 258.82,
+      "drawdown": 22.5,
+      "target_gap": 25.5,
+      "per_current": 47.3,
+      "per_percentile": 92.7,
+      "per_band": "15.3~39.7",
+      "score": 11.5,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "sector": "Technology",
+      "price": 329.72,
+      "drawdown": 14.3,
+      "target_gap": 26.9,
+      "per_current": null,
+      "per_percentile": null,
+      "per_band": null,
+      "score": 10.2,
+      "signals": [
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "sector": "Technology",
+      "price": 100.32,
+      "drawdown": 29.5,
+      "target_gap": 15.4,
+      "per_current": 314.0,
+      "per_percentile": 95.2,
+      "per_band": "18.9~151.1",
+      "score": 9.8,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Consumer Cyclical",
+      "price": 363.56,
+      "drawdown": 27.1,
+      "target_gap": 7.3,
+      "per_current": 378.5,
+      "per_percentile": 89.2,
+      "per_band": "50.5~387.9",
+      "score": 7.1,
+      "signals": [
+        "고점대비낙폭"
+      ],
+      "flags": [
+        "성장둔화"
+      ]
+    },
+    {
+      "ticker": "MDB",
+      "name": "MongoDB, Inc.",
+      "sector": "Technology",
+      "price": 373.87,
+      "drawdown": 21.0,
+      "target_gap": 21.9,
+      "per_current": null,
+      "per_percentile": null,
+      "per_band": null,
+      "score": 6.9,
+      "signals": [
+        "고점대비낙폭",
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "price": 503.6,
+      "drawdown": 13.9,
+      "target_gap": 22.1,
+      "per_current": 189.6,
+      "per_percentile": 71.5,
+      "per_band": "87.4~301.3",
+      "score": 6.1,
+      "signals": [
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday, Inc.",
+      "sector": "Technology",
+      "price": 185.09,
+      "drawdown": 25.9,
+      "target_gap": 12.7,
+      "per_current": 52.3,
+      "per_percentile": 78.4,
+      "per_band": "23.4~87.1",
+      "score": 5.9,
+      "signals": [
+        "고점대비낙폭"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Communication Services",
+      "price": 644.38,
+      "drawdown": 18.5,
+      "target_gap": 17.5,
+      "per_current": 23.5,
+      "per_percentile": 47.0,
+      "per_band": "15.4~31.5",
+      "score": 4.6,
+      "signals": [
+        "목표가괴리"
+      ],
+      "flags": []
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Technology",
+      "price": 338.49,
+      "drawdown": 15.1,
+      "target_gap": 16.2,
+      "per_current": 243.3,
+      "per_percentile": 83.7,
+      "per_band": "59.0~270.0",
+      "score": 1.1,
       "signals": [
         "목표가괴리"
       ],

@@ -64,10 +64,14 @@ def build_universe(tickers: list[str] | None = None) -> list[dict]:
         tickers = sorted(set(tickers) | set(config.FALLBACK_TICKERS))
 
     universe = []
+    fetched = 0
     print(f"우량 필터 검사 시작: {len(tickers)}개 종목")
     for i, t in enumerate(tickers, 1):
         try:
             info = yf.Ticker(t).info
+            if not info or not info.get("marketCap"):
+                raise ValueError("시가총액 데이터 없음")
+            fetched += 1
         except Exception as e:
             print(f"  [{i}/{len(tickers)}] {t}: 조회 실패 ({e})")
             continue
@@ -86,6 +90,9 @@ def build_universe(tickers: list[str] | None = None) -> list[dict]:
             )
             print(f"  [{i}/{len(tickers)}] {t}: ✓ 유니버스 편입")
         time.sleep(0.3)  # yfinance 속도 제한 완화
+
+    if fetched == 0:
+        raise RuntimeError("우량주 목록 조회에 실패했습니다. 기존 목록을 유지합니다.")
 
     payload = {
         "updated_at": datetime.now().isoformat(timespec="seconds"),

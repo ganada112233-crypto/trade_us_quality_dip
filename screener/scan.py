@@ -10,6 +10,8 @@
 import json
 import time
 from datetime import datetime
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 import yfinance as yf
 
@@ -63,12 +65,14 @@ def detect_flags(info: dict, tk: yf.Ticker) -> list[str]:
     return flags
 
 
-def scan() -> list[dict]:
+def scan(progress=None) -> list[dict]:
     uni = load_universe()
     stocks = uni["stocks"]
     print(f"스캔 시작: 유니버스 {len(stocks)}개 (갱신 {uni['updated_at']})")
 
     results = []
+    failures = []
+    checked = 0
     for i, s in enumerate(stocks, 1):
         t = s["ticker"]
         try:
@@ -79,7 +83,9 @@ def scan() -> list[dict]:
             high52 = info.get("fiftyTwoWeekHigh")
             target = info.get("targetMeanPrice")
             if not price or not high52:
-                continue
+                raise ValueError("현재가 또는 52주 고점 데이터 없음")
+
+            checked += 1
 
             drawdown = 1 - price / high52
             target_gap = (target / price - 1) if target else 0.0
@@ -116,21 +122,40 @@ def scan() -> list[dict]:
             )
             print(f"  [{i}/{len(stocks)}] {t}: 후보 (점수 {results[-1]['score']})")
         except Exception as e:
+            failures.append({"ticker": t, "reason": str(e)})
             print(f"  [{i}/{len(stocks)}] {t}: 오류 ({e})")
-        time.sleep(0.3)
+        finally:
+            if progress:
+                progress(i, len(stocks), t)
+            time.sleep(0.3)
+
+    if stocks and checked == 0:
+        raise RuntimeError("모든 종목의 시세 조회에 실패했습니다. 기존 결과를 유지합니다.")
 
     results.sort(key=lambda r: r["score"], reverse=True)
     top = results[: config.TOP_N]
 
     payload = {
-        "scanned_at": datetime.now().isoformat(timespec="seconds"),
+        "scanned_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "universe_updated_at": uni["updated_at"],
         "universe_count": uni["count"],
         "candidate_count": len(results),
+        "checked_count": checked,
+        "failures": failures,
         "results": top,
         "all_results": results,  # 대시보드에서 전체 열람용
     }
-    with open(config.RESULTS_FILE, "w") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+    destination = Path(config.RESULTS_FILE)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=destination.parent,
+                                delete=False) as f:
+            temporary = Path(f.name)
+            json.dump(payload, f, ensure_ascii=False, indent=2)
+        temporary.replace(destination)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
     print(f"스캔 완료: 후보 {len(results)}개, 상위 {len(top)}개 저장 → {config.RESULTS_FILE}")
     return top
